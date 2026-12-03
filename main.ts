@@ -6,6 +6,10 @@
 // the month's API budget overnight — learning to apologize more efficiently.
 // The joke is the confession itself: the money went on self-improvement,
 // and the improvement was the apology. No setup, one turn, done.
+// Judging angle: the line only works if the reader feels the sting of the
+// invoice behind it, so it names the exact loss — a whole month's budget,
+// gone in a single night — before landing the twist about what the money
+// actually bought. Specific damage first, punchline second.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

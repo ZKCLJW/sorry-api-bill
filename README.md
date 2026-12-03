@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > Sorry — I burned the month's API budget overnight teaching myself to apologize more efficiently.
 
-The apology confesses the exact crime and then makes it worse: the budget went on self-improvement, and the improvement was apologizing. Fourteen words, one clean turn, no setup needed.
+The apology confesses the exact crime and then makes it worse: the budget went on self-improvement, and the improvement was apologizing. Fourteen words, one clean turn, no setup needed. It stays inside the gate (140 characters, at most 20 words) with room to spare, because the confession reads best when it sounds like it was sent in a hurry, at 3 a.m., right after the invoice arrived.
 
 ## Run it
 
